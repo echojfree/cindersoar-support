@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#081729">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-itunes-app" content="app-id=6847050144">
+<title>烬羽逐日 · Cindersoar｜iPhone 和 iPad 飞行动作游戏</title>
+<meta name="description" content="等赤潮变成金色，松手弹返。带着机械隼和五位风灵，飞过四片天空。免费首发，支持离线游玩。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="烬羽逐日 · Cindersoar｜iPhone 和 iPad 飞行动作游戏">
+<meta property="og:description" content="等赤潮变成金色，松手弹返。带着机械隼和五位风灵，飞过四片天空。免费首发，支持离线游玩。">
+<meta property="og:image" content="https://echojfree.github.io/cindersoar-support/sunrise.jpg">
+<meta property="og:url" content="https://echojfree.github.io/cindersoar-support/index.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="canonical" href="https://echojfree.github.io/cindersoar-support/index.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://echojfree.github.io/cindersoar-support/">
+<link rel="alternate" hreflang="en" href="https://echojfree.github.io/cindersoar-support/en.html">
+<link rel="stylesheet" href="flight.css">
+<link rel="preload" href="sunrise.jpg" as="image">
+<script defer src="flight.js"></script>
+</head>
+<body>
+<header>
+  <div class="sky" aria-hidden="true">
+    <img src="sunrise.jpg" alt="" class="active" fetchpriority="high">
+    <img src="furnace.jpg" alt="" loading="lazy">
+    <img src="ice.jpg" alt="" loading="lazy">
+    <img src="eclipse.jpg" alt="" loading="lazy">
+  </div>
+  <nav class="wrap">
+    <a class="brand" href="index.html" aria-label="烬羽逐日">
+      <svg viewBox="0 0 84 58" width="55" height="42" aria-hidden="true" fill="currentColor"><circle cx="42" cy="28" r="25" fill="none" stroke="currentColor"/><path d="M42 6 47 13 42 18 37 13ZM0 13 30 16 42 26 54 16 84 13 70 22 54 24 46 34 42 53 38 34 30 24 14 22ZM14 26 28 29 34 37 23 32ZM70 26 56 29 50 37 61 32Z"/></svg>
+      <span>CINDERSOAR</span>
+    </a>
+    <div class="links"><a href="#play">试试弹返</a><a href="support.html">玩家支持</a><a href="en.html" lang="en">English</a></div>
+  </nav>
+  <div class="wrap intro">
+    <span class="kicker">iPhone　/　iPad</span>
+    <h1>烬羽逐日</h1>
+    <p id="hook" aria-live="polite">日出只剩最后一星火种。带它穿过云海，去找那只被困在钟楼里的小家伙。</p>
+    <div class="cta">
+      <button type="button" id="watch"><span aria-hidden="true">▶</span>游戏实录 <small>00:30</small></button>
+      <a href="#play">试试手感 <span aria-hidden="true">↓</span></a>
+    </div>
+    <p class="status">免费首发　·　离线游玩　·　无广告和内购</p>
+  </div>
+  <div class="wrap choices" role="group" aria-label="切换空域">
+  <button type="button" data-line="日出只剩最后一星火种。带它穿过云海，去找那只被困在钟楼里的小家伙。" aria-pressed="true"><em>01</em><b>曙光群岛</b><small>穿过风环，唤醒钟楼</small></button>
+<button type="button" data-line="金色的船帆快要消失了。击破熔心，向上扬起双翼，接住那股热风。" aria-pressed="false"><em>02</em><b>丹霞熔城</b><small>击破熔心，追上风舟</small></button>
+<button type="button" data-line="鲸的歌声越过冰原。按住振翼，看藏在雾里的星门一扇扇亮起来。" aria-pressed="false"><em>03</em><b>霜夜极境</b><small>听见鲸歌，发现星门</small></button>
+<button type="button" data-line="日门点按，月门按住。等最后一道赤潮转金，带着同行者一起回家。" aria-pressed="false"><em>04</em><b>日蚀王座</b><small>太阳与月亮轮流照亮归途</small></button>
+  </div>
+</header>
+<main>
+  <section class="wrap practice" id="play">
+    <div class="paragraph">
+      <span class="kicker">01　/　振翼</span>
+      <h2>等它变金，再松手。</h2>
+      <p>按住圆心，观察红圈。金色出现时松开手指，迎面而来的赤潮就会被你送回去。</p>
+      <p class="tiny">这里可以练习松手的时机。网页练习不记录成绩。</p>
+    </div>
+    <div class="demo">
+      <button id="pulse" type="button" aria-describedby="feedback" data-begin="按住" data-start="再等等" data-aim="松手！" data-good="接住了！这就是一次弹返。" data-early="早了一点。等红圈转金，再松手。" data-late="慢了一点。下次看到金光就松手。" data-retry="再来一次" aria-label="按住圆心，观察红圈。金色出现时松开手指，迎面而来的赤潮就会被你送回去。">
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <circle cx="100" cy="100" r="95" opacity=".55" fill="none" stroke="#99d8db" stroke-width=".8" stroke-dasharray="1.4 4.8"/>
+        <circle cx="100" cy="100" r="58" fill="#051831b3" stroke="#ffde9a" stroke-width="1.5"/>
+        <circle cx="100" cy="100" r="58" id="signal" fill="none" stroke="#f46759" stroke-width="4"/>
+        <path d="M100 31 105 37 100 42 95 37ZM100 169 105 163 100 158 95 163ZM31 100 37 105 42 100 37 95ZM169 100 163 95 158 100 163 105Z" fill="#ffe1a0"/>
+      </svg>
+      <span>按住</span></button>
+      <div role="status" aria-live="polite" id="feedback">按住圆心或空格键，等金光出现。</div>
+    </div>
+  </section>
+  <section id="letter">
+    <div class="wrap split">
+      <div class="letter-art"><img src="race-zh.jpg" alt="机械隼振翼冲过空中城邦的风环" loading="lazy"></div>
+      <div class="paragraph">
+        <span class="kicker">02　/　第二封风信</span>
+        <h2>你能飞进 22.41 秒吗？</h2>
+        <p>一艘风舟从熔城起航。打开「风灵远征」里的「好友邀战」，翻到第二封《飞越熔城》，和一条真实记录的航迹比一比。</p>
+        <details><summary>查看破纪录的小窍门</summary><p>穿过环心可以加速。到熔心前先对准发光处，轻点振翼击破它，再向上拖动，让热风托你一程。</p></details>
+      </div>
+    </div>
+  </section>
+  <section class="wrap solo">
+    <div class="paragraph">
+      <span class="kicker">03　/　结伴远征</span>
+      <h2>救回来的风灵，还会再来。</h2>
+      <p>在岔口飞向右边的金笼。把两只风灵救出来，最后一程选「同心」。下一次面对守卫，它们会飞到你身边，和你一起弹回赤潮。</p>
+    </div>
+    <img src="crew-zh.jpg" alt="从羽装工坊近看机械隼的可动羽翼" loading="lazy">
+  </section>
+  <section id="takeoff">
+    <img src="icon.png" width="92" height="92" alt="" loading="lazy">
+    <h2>烬羽逐日</h2>
+    <p>在 iPhone 和 iPad 上自由切换横竖屏。支持触控、体感和兼容手柄。</p>
+    <a class="store" href="https://apps.apple.com/app/id6847050144" rel="noreferrer">在 App Store 查看 ↗</a>
+    <p class="tiny">商店页面将在当地正式上架后开放。</p>
+  </section>
+</main>
+<footer class="wrap">
+  <span>© 2026 echo</span>
+  <a href="support.html">玩家支持</a>
+  <a href="privacy.html">隐私政策</a>
+  <a href="font-license.txt">字体许可</a>
+  <a href="en.html">English</a>
+</footer>
+<dialog aria-label="游戏实录">
+  <div class="bar"><span>游戏画面　·　iOS 模拟器录制</span><button id="close" aria-label="关闭短片">×</button></div>
+  <video src="preview-zh.mp4" controls playsinline preload="none" poster="race-zh.jpg"></video>
+  <a href="preview-zh.mp4" download>保存预览片 ↓</a>
+</dialog>
+<noscript><p><a href="preview-zh.mp4">游戏实录</a></p></noscript>
+</body></html>

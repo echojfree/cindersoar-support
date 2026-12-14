@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#081729">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-itunes-app" content="app-id=6847050144">
+<title>Cindersoar · Fly a clockwork falcon on iPhone and iPad</title>
+<meta name="description" content="Release on gold to return a wave. Race a skiff or lead lost spirits home in this offline flight game for iPhone and iPad. Free at launch.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cindersoar · Fly a clockwork falcon on iPhone and iPad">
+<meta property="og:description" content="Release on gold to return a wave. Race a skiff or lead lost spirits home in this offline flight game for iPhone and iPad. Free at launch.">
+<meta property="og:image" content="https://echojfree.github.io/cindersoar-support/sunrise.jpg">
+<meta property="og:url" content="https://echojfree.github.io/cindersoar-support/en.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="canonical" href="https://echojfree.github.io/cindersoar-support/en.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://echojfree.github.io/cindersoar-support/">
+<link rel="alternate" hreflang="en" href="https://echojfree.github.io/cindersoar-support/en.html">
+<link rel="stylesheet" href="flight.css">
+<link rel="preload" href="sunrise.jpg" as="image">
+<script defer src="flight.js"></script>
+</head>
+<body>
+<header>
+  <div class="sky" aria-hidden="true">
+    <img src="sunrise.jpg" alt="" class="active" fetchpriority="high">
+    <img src="furnace.jpg" alt="" loading="lazy">
+    <img src="ice.jpg" alt="" loading="lazy">
+    <img src="eclipse.jpg" alt="" loading="lazy">
+  </div>
+  <nav class="wrap">
+    <a class="brand" href="en.html" aria-label="Cindersoar">
+      <svg viewBox="0 0 84 58" width="55" height="42" aria-hidden="true" fill="currentColor"><circle cx="42" cy="28" r="25" fill="none" stroke="currentColor"/><path d="M42 6 47 13 42 18 37 13ZM0 13 30 16 42 26 54 16 84 13 70 22 54 24 46 34 42 53 38 34 30 24 14 22ZM14 26 28 29 34 37 23 32ZM70 26 56 29 50 37 61 32Z"/></svg>
+      <span>CINDERSOAR</span>
+    </a>
+    <div class="links"><a href="#play">Try a parry</a><a href="support-en.html">Support</a><a href="index.html" lang="zh-Hans">简体中文</a></div>
+  </nav>
+  <div class="wrap intro">
+    <span class="kicker">iPhone　/　iPad</span>
+    <h1>Cindersoar</h1>
+    <p id="hook" aria-live="polite">The last spark of sunrise rests between your wings. Someone in the bell tower needs you.</p>
+    <div class="cta">
+      <button type="button" id="watch"><span aria-hidden="true">▶</span>Watch gameplay <small>00:30</small></button>
+      <a href="#play">Try a parry <span aria-hidden="true">↓</span></a>
+    </div>
+    <p class="status">Free at launch · Offline · No ads or in-app purchases</p>
+  </div>
+  <div class="wrap choices" role="group" aria-label="Explore the skies">
+  <button type="button" data-line="The last spark of sunrise rests between your wings. Someone in the bell tower needs you." aria-pressed="true"><em>01</em><b>Jade Basin</b><small>Wake the bell tower</small></button>
+<button type="button" data-line="A golden sail slips over the horizon. Break a glowing core and let the rising air carry you." aria-pressed="false"><em>02</em><b>Brass Canyon</b><small>Outrun the skiff</small></button>
+<button type="button" data-line="Hold Wing when you hear the whale. A line of hidden gates will light up in the fog." aria-pressed="false"><em>03</em><b>Polar Night</b><small>Listen for the whale</small></button>
+<button type="button" data-line="Tap for the sun. Hold for the moon. When the last wave turns gold, call your friends home." aria-pressed="false"><em>04</em><b>Eclipse</b><small>Bring the dawn home</small></button>
+  </div>
+</header>
+<main>
+  <section class="wrap practice" id="play">
+    <div class="paragraph">
+      <span class="kicker">01　/　WING</span>
+      <h2>Release on gold.</h2>
+      <p>Hold the center of the ring. Wait for the red circle to turn gold, then let go. In flight, this returns a wave to the guardian who sent it.</p>
+      <p class="tiny">This timing exercise runs in your browser. No scores are stored.</p>
+    </div>
+    <div class="demo">
+      <button id="pulse" type="button" aria-describedby="feedback" data-begin="Hold" data-start="Wait" data-aim="Release!" data-good="You got it! That’s a parry." data-early="A little early. Wait for the ring to turn gold." data-late="Just late. Let go as soon as you see gold." data-retry="Try again" aria-label="Hold the center of the ring. Wait for the red circle to turn gold, then let go. In flight, this returns a wave to the guardian who sent it.">
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <circle cx="100" cy="100" r="95" opacity=".55" fill="none" stroke="#99d8db" stroke-width=".8" stroke-dasharray="1.4 4.8"/>
+        <circle cx="100" cy="100" r="58" fill="#051831b3" stroke="#ffde9a" stroke-width="1.5"/>
+        <circle cx="100" cy="100" r="58" id="signal" fill="none" stroke="#f46759" stroke-width="4"/>
+        <path d="M100 31 105 37 100 42 95 37ZM100 169 105 163 100 158 95 163ZM31 100 37 105 42 100 37 95ZM169 100 163 95 158 100 163 105Z" fill="#ffe1a0"/>
+      </svg>
+      <span>Hold</span></button>
+      <div role="status" aria-live="polite" id="feedback">Press and hold the ring or the space bar.</div>
+    </div>
+  </section>
+  <section id="letter">
+    <div class="wrap split">
+      <div class="letter-art"><img src="race-en.jpg" alt="A gold falcon flying toward a ring over the floating city" loading="lazy"></div>
+      <div class="paragraph">
+        <span class="kicker">02　/　LETTER TWO</span>
+        <h2>Can you beat 22.41 seconds?</h2>
+        <p>A skiff is leaving the city of brass. Open Voyage, choose the challenge at the bottom left of the map and turn to the second letter. A recorded rival is waiting on the starting line.</p>
+        <details><summary>Show a racing tip</summary><p>Fly through the centers of consecutive rings for speed. Aim for the glow, tap Wing to break the core, then pull up to ride the hot air.</p></details>
+      </div>
+    </div>
+  </section>
+  <section class="wrap solo">
+    <div class="paragraph">
+      <span class="kicker">03　/　WINDSONG VOYAGE</span>
+      <h2>The ones you save fly beside you.</h2>
+      <p>Take the right fork and free two spirits from the golden cages. Choose the blessing that lets your companions join your return. On the last leg, watch them fly back to help you face the guardian.</p>
+    </div>
+    <img src="crew-en.jpg" alt="The articulated wings of a mechanical falcon in the workshop" loading="lazy">
+  </section>
+  <section id="takeoff">
+    <img src="icon.png" width="92" height="92" alt="" loading="lazy">
+    <h2>Cindersoar</h2>
+    <p>Play on iPhone or iPad, in portrait or landscape. Use touch, tilt steering or a compatible controller.</p>
+    <a class="store" href="https://apps.apple.com/app/id6847050144" rel="noreferrer">View on the App Store ↗</a>
+    <p class="tiny">The store page opens when the game launches in your region.</p>
+  </section>
+</main>
+<footer class="wrap">
+  <span>© 2026 echo</span>
+  <a href="support-en.html">Support</a>
+  <a href="privacy-en.html">Privacy</a>
+  <a href="font-license.txt">Font license</a>
+  <a href="index.html">简体中文</a>
+</footer>
+<dialog aria-label="Watch gameplay">
+  <div class="bar"><span>Gameplay captured in the iOS Simulator</span><button id="close" aria-label="Close preview">×</button></div>
+  <video src="preview-en.mp4" controls playsinline preload="none" poster="race-en.jpg"></video>
+  <a href="preview-en.mp4" download>Save preview ↓</a>
+</dialog>
+<noscript><p><a href="preview-en.mp4">Watch gameplay</a></p></noscript>
+</body></html>

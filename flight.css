@@ -1,0 +1,98 @@
+@font-face{font-family:Plume;src:url(title.ttf);font-display:swap}
+:root{color-scheme:dark;--dusk:#061529;--sand:#ffdc96;--mist:#c4d9e8;--rule:#f0f8ff32;--jade:#99f0d5}
+*{box-sizing:border-box}
+body{background:var(--dusk);color:#fff8e9;margin:0;font:16px/1.7 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+a,button{color:inherit;cursor:pointer;text-decoration:none;font:inherit;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button{border:0;background:none;padding:0}
+a:hover,button:hover{color:var(--sand)}
+:focus-visible{outline:3px solid var(--jade);outline-offset:6px}
+p,h1,h2{margin:0}
+.wrap{width:min(87vw,1320px);margin-inline:auto}
+header{position:relative;isolation:isolate;overflow:hidden;display:grid;grid-template-rows:auto 1fr auto;min-height:clamp(710px,98svh,1040px)}
+.sky,.sky:after,.sky img{position:absolute;inset:0;pointer-events:none}
+.sky{z-index:-1;background:#081629}
+.sky img{left:17%;width:83%;height:100%;object-fit:cover;object-position:center 46%;opacity:0;transition:opacity .52s}
+.sky .active{opacity:1}
+.sky:after{content:'';background:linear-gradient(180deg,#020d20cf,transparent 19%,transparent 51%,#061529b8 77%,var(--dusk)),linear-gradient(90deg,#041122 0%,#061529 17%,#081630d6 30%,#0a1e3644 54%,transparent 73%)}
+nav,footer,.links,.brand,.choices,.cta,.bar{display:flex;align-items:center;justify-content:space-between}
+nav{height:93px;border-bottom:1px solid var(--rule)}
+.brand{gap:16px;color:var(--sand);font:600 16px Georgia;letter-spacing:.22em}
+.links{gap:38px;font-size:15px;text-shadow:0 1px 7px #04132d}
+.intro{align-self:center;padding:50px 0 64px}
+.kicker{font:14px/1.6 Georgia,"Songti SC",SimSun,serif;color:var(--sand);letter-spacing:.22em}
+.kicker:before{content:"";display:inline-block;margin:0 16px 4px 0;width:41px;height:1px;background:currentColor}
+h1{font:clamp(74px,9.6vw,156px)/1.25 Plume,serif;letter-spacing:-.025em;margin:10px 0 24px -.06em;text-shadow:0 5px 33px #030f20b3}
+:lang(en) h1{font:normal clamp(54px,7.9vw,129px)/1.2 Georgia,serif;letter-spacing:-.057em;margin-left:-.025em}
+#hook{font-size:clamp(17px,1.4vw,23px);letter-spacing:.05em;line-height:1.9;max-width:24em;text-shadow:0 2px 8px #081a30}
+:lang(en) #hook{max-width:min(420px,40vw);letter-spacing:.01em;line-height:1.68;min-height:3.45em}
+.cta{justify-content:flex-start;gap:31px;margin:35px 0 14px}
+#watch,.store{display:inline-flex;align-items:center;justify-content:center;gap:15px;padding:17px 28px;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);color:#241506;background:linear-gradient(111deg,#fff0be,#edb358);font-weight:700;font-size:17px}
+#watch:hover,.store:hover{filter:brightness(1.07)}
+#watch span{font-size:13px}
+#watch small{font:14px Georgia}
+.cta a span{display:inline-block;font-size:22px;margin-left:7px;color:var(--sand)}
+.status{color:var(--mist);font-size:14px}
+.choices{gap:3.8%;padding-bottom:42px}
+.choices button{border-top:1px solid #eaffff70;position:relative;flex:1;text-align:left;padding:22px 0 4px}
+.choices button:before{content:'';display:block;height:8px;width:8px;background:#7891a4;position:absolute;top:-4.5px;transform:rotate(45deg)}
+.choices [aria-pressed=true]{color:var(--sand);border-color:currentColor}
+.choices [aria-pressed=true]:before{background:currentColor;box-shadow:0 0 13px #f6c065}
+.choices b{font:600 clamp(19px,1.65vw,28px)/1.45 Georgia,"Songti SC",SimSun,serif;letter-spacing:.075em}
+.choices small{display:block;color:var(--mist);font-size:14px;margin:7px 0 0}
+.choices em{font:14px Georgia,serif;letter-spacing:.1em;margin-right:15px}
+:lang(en) .choices b{letter-spacing:0;font-weight:400}
+section{padding-block:94px}
+.practice,.solo,.split{display:grid;align-items:center;gap:7vw;grid-template-columns:1fr 1.3fr}
+.practice{padding-top:56px}
+.split{grid-template-columns:1.37fr 1fr}
+.paragraph{max-width:540px}
+h2{font:600 clamp(30px,3vw,50px)/1.4 Georgia,"Songti SC",SimSun,serif;letter-spacing:.03em;margin:11px 0 24px}
+:lang(en) h2{font-weight:400;line-height:1.17;letter-spacing:-.018em}
+.paragraph p,#takeoff p{font-size:17px;line-height:2;color:var(--mist)}
+:lang(en) .paragraph p{line-height:1.85}
+p.tiny,#takeoff p.tiny{font-size:14px;margin-top:12px;color:#a4bbcb}
+#letter{background:#0a2035}
+#letter img,.solo img{width:100%;display:block;box-shadow:0 15px 50px #01081776}
+details{margin:24px 0 0}summary{cursor:pointer;color:var(--sand);padding:13px 0;border-top:1px solid var(--rule)}
+.demo{text-align:center;padding:19px 0 27px;background:radial-gradient(ellipse closest-side,#143755a6,transparent),linear-gradient(0deg,#041629 2%,#0001 60%),url(ice.jpg) center 57% / cover;border-radius:48% 48% 7% 7%/21% 21% 6% 6%}
+#pulse{position:relative;display:inline-grid;place-items:center;width:min(80%,328px);aspect-ratio:1;border-radius:50%;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;color:#ffe1a1}
+#pulse svg{width:100%;position:absolute;inset:0;filter:drop-shadow(0 0 7px #010a15)}
+#pulse span{position:relative;font:600 24px Georgia,"Songti SC",SimSun,serif;text-shadow:0 1px 4px #111}
+#feedback{min-height:1.94em;font-size:15px;padding-inline:12px;letter-spacing:.018em;text-shadow:0 2px 7px #000}
+#takeoff{text-align:center;border-top:1px solid var(--rule);background:radial-gradient(closest-side at 50% 69%,#173752,transparent);padding-inline:6vw}
+#takeoff img{border-radius:23%}
+.store{margin-top:24px}.bar{padding:10px 21px}.bar span{font-size:14px;color:var(--mist)}.bar button{font-size:27px}
+footer{border-top:1px solid var(--rule);gap:28px;flex-wrap:wrap;padding:30px 0 50px;font-size:14px;color:var(--mist)}
+footer span{margin-right:auto}
+dialog{background:#051224;color:white;border:1px solid #e4c89188;padding:0;width:min(1180px,94vw);max-height:95svh;box-shadow:0 25px 110px #000a}
+dialog::backdrop{background:#020916cb;backdrop-filter:blur(9px)}
+dialog video{width:100%;max-height:72svh;display:block;background:black}
+dialog a{display:block;width:fit-content;color:var(--sand);font-size:14px;margin:15px 21px}
+@media(max-width:1000px){
+.wrap{width:90%}.links{gap:23px}.choices small{font-size:12px}.choices em{margin-right:8px}
+.practice,.solo,.split{gap:4vw}.choices{gap:18px}
+}
+@media(max-width:860px){.practice,.solo,.split{grid-template-columns:1fr;gap:38px}.letter-art{order:2}.paragraph{max-width:none}section{padding-block:62px}.demo{border-radius:12px}
+.choices em{display:block;margin:0 0 3px}.choices b{font-size:17px}.choices button{padding-top:16px}
+.cta{gap:19px}#watch{padding:15px 22px;gap:12px}.brand{font-size:13px;gap:8px}.brand svg{width:42px}}
+@media(max-width:700px){
+header{min-height:clamp(733px,100svh,930px)}nav{height:67px;border:0}
+.sky img{left:-19%;width:138%;height:55%;object-position:center}
+.sky:after{background:linear-gradient(180deg,#03112ec2,transparent 15%,transparent 27%,#061529e6 49%,var(--dusk) 55%)}
+.intro{align-self:end;padding:0 0 27px;margin-top:max(34svh,239px)}
+h1{font-size:17vw;line-height:1.15;margin:6px 0 11px}
+:lang(en) h1{font-size:16vw;line-height:1.1}
+#hook,:lang(en) #hook{max-width:100%;font-size:15px;min-height:3.55em;letter-spacing:0;line-height:1.75}
+.kicker{font-size:12px}.status{font-size:13px}.cta{margin:19px 0 11px;gap:19px}.cta a{font-size:14px}
+#watch{font-size:15px;padding:14px 16px;gap:9px}#watch small{font-size:12px}
+.links a:first-child{display:none}.links{font-size:13px;gap:17px}
+.choices{padding-bottom:27px;gap:11px}.choices small{display:none}.choices em{font-size:12px}.choices b{font-size:14px;letter-spacing:.025em}.choices button{text-align:center}.choices{align-items:stretch}
+:lang(en) .choices b{font-size:14px;display:block;max-width:6em;line-height:1.23;margin:auto}
+section{padding-block:43px}.paragraph p,#takeoff p{font-size:16px}.practice{padding-top:42px}.solo,.practice,.split{gap:27px}
+footer{gap:16px;font-size:13px}footer span{width:100%}}
+@media(max-width:390px){
+.brand{font-size:11px}.brand svg{width:34px}.links{gap:12px}#watch small{display:none}
+.choices b,:lang(en) .choices b{font-size:13px}.choices{gap:7px}.kicker{letter-spacing:.15em}
+#hook,:lang(en) #hook{font-size:14px}.status{font-size:12px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
