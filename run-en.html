@@ -19,6 +19,7 @@
 <link rel="alternate" hreflang="en" href="https://echojfree.github.io/cindersoar-support/run-en.html">
 <link rel="stylesheet" href="run.css">
 <link rel="preload" href="furnace.jpg" as="image">
+<script defer src="invite.js"></script>
 <script defer src="run.js"></script>
 </head>
 <body data-state="loading">
@@ -42,6 +43,7 @@
     <button id="retry" type="button" hidden>Try again</button>
     <button id="share" type="button" hidden>Share run ↗</button>
    </div>
+   <button id="card" data-pre="Invite a friend" data-finish="Make a challenge card" type="button" aria-haspopup="dialog" hidden>Make a challenge card ↗</button>
    <p id="updates" class="fine" role="status" aria-live="polite">One flight. Your best time lasts until you leave this page.</p>
    <textarea readonly hidden aria-label="Share run" rows="4"></textarea>
    <a href="en.html#letter" id="explore">See the other flights &nbsp;→</a>
@@ -54,5 +56,17 @@
   <a href="kiln-notices.txt">Open-source credits</a>
  </footer>
 </main>
+<dialog id="invitation" aria-label="Make a challenge card">
+ <article>
+  <div><b>Make a challenge card</b><button type="button" id="close-card" aria-label="Close card">×</button></div>
+  <img id="card-image" width="1200" height="1500" alt="" hidden>
+  <p id="card-status" role="status"></p>
+  <div>
+   <a id="save-card" download="Cindersoar-Kiln-Sprint.png" hidden>Save image ↓</a>
+   <button type="button" id="big-code" data-code="Show QR" data-default="Show card" hidden>Show QR</button>
+   <button type="button" id="send-card" hidden>Share image ↗</button>
+  </div>
+ </article>
+</dialog>
 </body>
 </html>

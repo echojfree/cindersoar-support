@@ -66,4 +66,18 @@ h1,:lang(en) h1,[data-state=done] h1,[data-state=paused] h1{font-size:35px;margi
 #actions{margin:8px 0}#actions button{padding:11px 16px;font-size:14px}
 .overline,.fine,#goal{font-size:11px}#instructions,#explore{font-size:13px}#explore{margin-top:3px}
 }
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}#card{color:var(--gold);border:1px solid #fdd89770;padding:9px 17px;background:#05162d;margin:0 0 3px;min-height:44px}
+#invitation{border:1px solid #d9c28977;background:#08192b;padding:0;color:#fff9eb;width:min(94vw,487px);max-height:94svh;overscroll-behavior:contain}
+#invitation::backdrop{background:#031122df;backdrop-filter:blur(8px)}
+#invitation article{padding:4px 18px 19px}
+#invitation article div{display:flex;align-items:center;justify-content:space-between;gap:16px}
+#invitation #card-image.enlarged{width:287px;max-width:100%;object-fit:contain}
+#invitation img{display:block;max-width:100%;width:auto;height:auto;max-height:64svh;margin:auto}
+/* Integral module widths keep the preview QR sharp at 1x as well as 2x. */
+@media(max-width:480px) and (min-height:610px){#invitation img{max-width:min(100%,300px)}}
+@media(min-width:481px) and (min-height:880px){#invitation img{max-width:min(100%,450px)}}
+#invitation [hidden],#card[hidden]{display:none}
+#close-card,#send-card,#save-card,#big-code{background:transparent;border:0;color:var(--gold);padding:8px 0}
+#close-card{font-size:28px;min-width:44px;margin-right:-8px}
+@media(max-width:440px){#invitation article div:last-child{font-size:13px;gap:6px;flex-wrap:wrap}}
+#card-status{font-size:14px;color:var(--mist);margin:14px 0 7px}

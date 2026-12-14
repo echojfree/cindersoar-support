@@ -19,6 +19,7 @@
 <link rel="alternate" hreflang="en" href="https://echojfree.github.io/cindersoar-support/run-en.html">
 <link rel="stylesheet" href="run.css">
 <link rel="preload" href="furnace.jpg" as="image">
+<script defer src="invite.js"></script>
 <script defer src="run.js"></script>
 </head>
 <body data-state="loading">
@@ -42,6 +43,7 @@
     <button id="retry" type="button" hidden>再来一次</button>
     <button id="share" type="button" hidden>分享邀战 ↗</button>
    </div>
+   <button id="card" data-pre="邀请朋友试飞" data-finish="生成挑战卡" type="button" aria-haspopup="dialog" hidden>生成挑战卡 ↗</button>
    <p id="updates" class="fine" role="status" aria-live="polite">仅此一程。关闭页面后，试玩成绩会消失。</p>
    <textarea readonly hidden aria-label="分享邀战" rows="4"></textarea>
    <a href="index.html#letter" id="explore">回到官网，看看其他航线 &nbsp;→</a>
@@ -54,5 +56,17 @@
   <a href="kiln-notices.txt">开源许可</a>
  </footer>
 </main>
+<dialog id="invitation" aria-label="生成挑战卡">
+ <article>
+  <div><b>生成挑战卡</b><button type="button" id="close-card" aria-label="关闭挑战卡">×</button></div>
+  <img id="card-image" width="1200" height="1500" alt="" hidden>
+  <p id="card-status" role="status"></p>
+  <div>
+   <a id="save-card" download="Cindersoar-Kiln-Sprint.png" hidden>保存图片 ↓</a>
+   <button type="button" id="big-code" data-code="查看大码" data-default="查看卡片" hidden>查看大码</button>
+   <button type="button" id="send-card" hidden>分享图片 ↗</button>
+  </div>
+ </article>
+</dialog>
 </body>
 </html>

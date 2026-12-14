@@ -50,6 +50,7 @@ function view(state){
     window.scrollTo(0,0);
   }
   retry.hidden=state!=='paused';
+  if(state!=='done')window.updateInvitation?.(null);
   share.hidden=state!=='done';
   manual.hidden=true;
   keys.hidden=state==='done'||state==='error';
@@ -105,6 +106,7 @@ function finish(won,ahead,clock,target,hits,score){
   dial(won?value:'22.41');
   title.textContent=ahead?lang('超越镜影','You beat the ghost'):won?lang('抵达终点','Across the line'):lang('再追一次','Try another line');
   const targetSeconds=seconds(target).toFixed(2);
+  window.updateInvitation?.({won,time:value,target:targetSeconds,hits,score});
   const line=lang('镜影用了 '+targetSeconds+' 秒。','The ghost flew it in '+targetSeconds+' s. ');
   tips.textContent=won?line+lang('你穿过 '+hits+' 道风环，拿到了 '+score+' 分。','You hit '+hits+' rings for '+score+' points.'):
     lang('瞄准蓝绿色的环心。轮子挡路时，靠近后轻点振翼冲破熔心。','Aim for the center of each blue ring. When a wheel blocks your way, tap Wing just before you hit its glowing core.');
@@ -178,6 +180,7 @@ var Module={
     if(broken)return;
     prepared=true;
     view('ready');
+    window.updateInvitation?.({won:false,target:'22.41',invitation:true});
     label.textContent=lang('起飞','Take flight');
     go.disabled=false;
     resize();
